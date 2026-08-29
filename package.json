@@ -1,0 +1,38 @@
+{
+  "name": "taskflow-app",
+  "version": "1.0.0",
+  "description": "Production-Ready Task Management Web Application",
+  "main": "server/dist/index.js",
+  "scripts": {
+    "dev": "concurrently \"npm run dev --prefix server\" \"npm run dev --prefix client\"",
+    "dev:server": "npm run dev --prefix server",
+    "dev:client": "npm run dev --prefix client",
+    "build": "npm run build --prefix server && npm run build --prefix client",
+    "build:server": "npm run build --prefix server",
+    "build:client": "npm run build --prefix client",
+    "start": "npm run start --prefix server",
+    "install:all": "npm install && npm install --prefix server && npm install --prefix client",
+    "prisma:generate": "npm run prisma:generate --prefix server",
+    "prisma:migrate": "npm run prisma:migrate --prefix server",
+    "prisma:seed": "npm run prisma:seed --prefix server",
+    "test": "npm test --prefix server",
+    "test:watch": "npm run test:watch --prefix server"
+  },
+  "keywords": [
+    "task-management",
+    "react",
+    "vite",
+    "typescript",
+    "tailwindcss",
+    "express",
+    "postgresql",
+    "prisma",
+    "jwt",
+    "production-ready"
+  ],
+  "author": "TaskFlow Team",
+  "license": "MIT",
+  "devDependencies": {
+    "concurrently": "^8.2.2"
+  }
+}
